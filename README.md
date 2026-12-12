@@ -27,7 +27,7 @@
 ### Social
 <h1>
   <a href="https://www.facebook.com/Tabiano12" target="_blank" rel="noreferrer"/><img src="https://upload.wikimedia.org/wikipedia/commons/b/b8/2021_Facebook_icon.svg" alt="git" width="40" height="40"/>
-  <a href="https://github.com/Tabiano" target="_blank" rel="noreferrer"/><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/GitHub_Invertocat_Logo.svg/640px-GitHub_Invertocat_Logo.svg.png" alt="git" width="40" height="40"/>
+  <a href="https://github.com/oyiDev" target="_blank" rel="noreferrer"/><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/GitHub_Invertocat_Logo.svg/640px-GitHub_Invertocat_Logo.svg.png" alt="git" width="40" height="40"/>
 </h1>
     
 <p>
